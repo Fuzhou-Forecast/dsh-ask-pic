@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AskPic · 问答附图",
+    "description": "AskPic 在可作答的 ask_user_question 卡片下方增加「回答附图」栏：点击「添加图片」、粘贴或拖入截图，再照常提交自定义回答。图片上传到当前 DSH 的附件存储，并作为补充用户消息随本次回答发给模型。支持 PNG、JPEG、WebP、GIF，每批最多 8 张；可预览、重试。不改动 plan-review 与只读回看卡片；关闭插件即恢复原生提问卡片。"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "dsh-ask-pic",
+  "version": "1.0.0",
+  "description": "AskPic — add images to ask_user_question custom answers in DeepSeek Harness (DSH).",
+  "license": "MIT",
+  "author": "Fuzhou-Forecast",
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "ask-user-question",
+    "image-upload",
+    "screenshot"
+  ],
+  "homepage": "https://github.com/Fuzhou-Forecast/dsh-ask-pic#readme",
+  "bugs": {
+    "url": "https://github.com/Fuzhou-Forecast/dsh-ask-pic/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Fuzhou-Forecast/dsh-ask-pic.git"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "CHANGELOG.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-user-questions",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-session"
+      ]
+    }
+  }
+}

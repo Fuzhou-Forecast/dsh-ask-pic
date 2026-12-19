@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AskPic · Images for question answers",
+    "description": "AskPic adds an Images for your answer bar under a live ask_user_question card. Add, paste or drop screenshots, then submit the card's custom answer as usual. Images are uploaded to this DSH attachment store and sent to the model as a supplementary user message with the answer. Supports PNG, JPEG, WebP and GIF, up to 8 images per batch, with preview and retry. Plan-review and read-only cards are unchanged; turning the plugin off restores the stock card."
+  }
+}
